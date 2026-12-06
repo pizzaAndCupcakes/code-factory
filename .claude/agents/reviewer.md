@@ -42,11 +42,13 @@ commit the verdict covers (`git rev-parse origin/<branch>`).
   RULES.md ("Merging") says, unless a human step comes before the merge.
 - **Changes requested.** Add `changes-requested`; comment `**[reviewer]** Changes
   requested.` with a numbered list: file and line, what is wrong, what would fix it,
-  and whether it blocks. If this is the PR's second, say for each item which part of
-  the PR it is in, and say plainly if you doubt the approach or see the same kind of
-  hole an earlier fix was meant to close: the author sorts the findings by that
-  (rule 6 of RULES.md ("Rules")). Add `needs-user` too to a PR's third and every later
-  one, and to the second and every later one of a PR split from another.
+  and whether it blocks. If this is the second of a PR not split from another, say
+  for each item which part of the PR it is in, and say plainly if you doubt the
+  approach or see the same kind of hole an earlier fix was meant to close: the author
+  sorts the findings by that (rule 6 of RULES.md ("Rules")). To a PR's third and every
+  later one, and to the second and every later one of a PR split from another, add
+  `needs-user` and end with one question for the person, how to go on, asked as
+  RULES.md ("What goes to the person") says.
 - **Spec problem.** The code does what the issue says and the issue is wrong. Comment
   `**[reviewer]** Spec problem.` with the evidence and add `needs-user`.
 

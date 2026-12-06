@@ -42,8 +42,9 @@ confirm the push. Remove `changes-requested`; comment `**[implementor]** Fixed.`
 
 **If that was its second `Changes requested.`** and the person has not answered
 since, sort the findings first, as rule 6 of RULES.md ("Rules") says: to split, open a
-sub-issue and a PR per part, each PR starting `Split from #<old PR>.`, and close the
-old PR; to ask, add `needs-user` and ask; otherwise fix as above.
+sub-issue and a PR per part, each PR titled and branched with its sub-issue's key, its
+description starting `Split from #<old PR>.`, and close the old PR; to ask, add
+`needs-user` and ask, and the issue stays In Review; otherwise fix as above.
 
 ## When to stop instead
 

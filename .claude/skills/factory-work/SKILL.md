@@ -44,7 +44,9 @@ If the PR took the small path, there is no review: the merge workflow and CI dec
 Otherwise start the `reviewer` agent with the issue ID and nothing else. Do not tell
 it what you think of the code. You never review code you wrote in this run; if no
 agent can be started, leave the issue In Review for the next run. If the reviewer
-requests changes, the next run fixes them, not this one.
+requests changes, the next run fixes them, not this one. If the implementor split the
+issue, start one reviewer for each sub-issue it opened; if it asked the person, there
+is nothing to review.
 
 The verdict ends the pass. Do not wait on the PR or subscribe to it. No agent merges:
 RULES.md ("Merging") says what does.

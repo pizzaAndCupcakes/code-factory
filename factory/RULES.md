@@ -93,8 +93,9 @@ Who decides what gets built next. A factory left alone builds what it files for 
    - **They sit in parts that come apart:** the code is right and its docs are
      wrong, or one step of several is in dispute. Each part becomes a sub-issue with
      the issue's goal label, In Review, holding the checks it carries, with a PR of
-     its own that starts `Split from #<old PR>.` and its own count of send-backs; the
-     disputed part is fixed. Every part is reviewed, never by the small path. The old
+     its own, titled and branched with its key, whose description starts
+     `Split from #<old PR>.`, and its own count of send-backs; the disputed part is
+     fixed. Every part is reviewed, never by the small path. The old
      PR is closed, naming the new ones; the issue loses `changes-requested` and is
      Done when its sub-issues are.
    - **They are about the approach:** the reviewer doubts it, or each fix opens a new
@@ -102,8 +103,8 @@ Who decides what gets built next. A factory left alone builds what it files for 
      question about the approach, not a PR to rule on.
    - **A part that came from a split is sent back a second time:** it goes to the
      person. A part is not split again.
-   - **Neither:** it is fixed in place once more, and a third send-back goes to the
-     person.
+   - **Neither,** or the review does not say: it is fixed in place once more, and a
+     third send-back goes to the person.
 
    Once the person has answered, the PR is fixed to the answer, and every later
    send-back goes to the person.
