@@ -23,6 +23,8 @@ The factory uses Linear. In your team:
   `goal-` label per goal in `factory/GOALS.md`.
 - Connect Linear to the GitHub repository, so a PR whose title starts with the issue
   key links to its issue and closes it on merge.
+- Turn on "Parent auto-close" (Settings > Team > Workflow), so an issue split into
+  sub-issues (rule 6) is Done when they are.
 - Create two log issues, "Quality log" and "Customer log", and name them in
   `CLAUDE.md` and `factory/PRODUCT.md`.
 
