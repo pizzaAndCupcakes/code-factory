@@ -45,8 +45,8 @@ commit the verdict covers (`git rev-parse origin/<branch>`).
   and whether it blocks. If this is the PR's second, say for each item which part of
   the PR it is in, and say plainly if you doubt the approach or see the same kind of
   hole an earlier fix was meant to close: the author sorts the findings by that
-  (RULES.md, rule 6). If the PR says it was split from another, its second also gets
-  `needs-user`.
+  (rule 6 of RULES.md ("Rules")). Add `needs-user` too to a PR's third and every later
+  one, and to the second and every later one of a PR split from another.
 - **Spec problem.** The code does what the issue says and the issue is wrong. Comment
   `**[reviewer]** Spec problem.` with the evidence and add `needs-user`.
 

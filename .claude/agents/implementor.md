@@ -40,14 +40,10 @@ Check out its branch. Fix every numbered item in the reviewer's latest `Changes
 requested.`, or answer it on the PR with the reason it stands. Run the gate, push,
 confirm the push. Remove `changes-requested`; comment `**[implementor]** Fixed.`.
 
-**If that was its second `Changes requested.`,** don't fix in place. Sort the findings
-(RULES.md, rule 6):
-
-- **Parts that come apart:** one PR per part, each starting `Split from #<old PR>.`,
-  the disputed part fixed. Close the old PR, naming the new ones.
-- **About the approach:** don't fix. Ask the person one question about the approach
-  (RULES.md, "What goes to the person").
-- **Itself a split part:** it has `needs-user`. Ask the person.
+**If that was its second `Changes requested.`** and the person has not answered
+since, sort the findings first, as rule 6 of RULES.md ("Rules") says: to split, open a
+sub-issue and a PR per part, each PR starting `Split from #<old PR>.`, and close the
+old PR; to ask, add `needs-user` and ask; otherwise fix as above.
 
 ## When to stop instead
 
